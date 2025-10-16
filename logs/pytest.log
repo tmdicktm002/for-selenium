@@ -1,0 +1,27 @@
+WARNING  2025-10-16 13:05:19 [pytest_result_log:122]  : -----------------Start: tests/test_address.py::test_new_address-----------------
+INFO     2025-10-16 13:05:36 [pytest_result_log:190]  : test status is PASSED (tests/test_address.py::test_new_address): 
+WARNING  2025-10-16 13:05:36 [pytest_result_log:128]  : ------------------End: tests/test_address.py::test_new_address------------------
+WARNING  2025-10-16 13:05:36 [pytest_result_log:122]  : ---------------Start: tests/test_address.py::test_update_address----------------
+INFO     2025-10-16 13:05:44 [pytest_result_log:190]  : test status is PASSED (tests/test_address.py::test_update_address): 
+WARNING  2025-10-16 13:05:44 [pytest_result_log:128]  : ----------------End: tests/test_address.py::test_update_address-----------------
+WARNING  2025-10-16 13:05:44 [pytest_result_log:122]  : -----------------Start: tests/test_address.py::test_del_address-----------------
+INFO     2025-10-16 13:05:45 [pytest_result_log:190]  : test status is PASSED (tests/test_address.py::test_del_address): 
+WARNING  2025-10-16 13:05:45 [pytest_result_log:128]  : ------------------End: tests/test_address.py::test_del_address------------------
+WARNING  2025-10-16 13:05:45 [pytest_result_log:122]  : ---------------Start: tests/test_address_po.py::test_new_address----------------
+INFO     2025-10-16 13:05:56 [pytest_result_log:190]  : test status is PASSED (tests/test_address_po.py::test_new_address): 
+WARNING  2025-10-16 13:05:56 [pytest_result_log:128]  : ----------------End: tests/test_address_po.py::test_new_address-----------------
+WARNING  2025-10-16 13:05:56 [pytest_result_log:122]  : -------------Start: tests/test_address_po.py::test_new_address_fail-------------
+INFO     2025-10-16 13:06:04 [pytest_result_log:190]  : test status is PASSED (tests/test_address_po.py::test_new_address_fail): 
+WARNING  2025-10-16 13:06:04 [pytest_result_log:128]  : --------------End: tests/test_address_po.py::test_new_address_fail--------------
+WARNING  2025-10-16 13:06:04 [pytest_result_log:122]  : --------------Start: tests/test_address_po.py::test_update_address--------------
+INFO     2025-10-16 13:06:11 [pytest_result_log:190]  : test status is PASSED (tests/test_address_po.py::test_update_address): 
+WARNING  2025-10-16 13:06:11 [pytest_result_log:128]  : ---------------End: tests/test_address_po.py::test_update_address---------------
+WARNING  2025-10-16 13:06:11 [pytest_result_log:122]  : ---------------Start: tests/test_address_po.py::test_del_address----------------
+INFO     2025-10-16 13:06:12 [pytest_result_log:190]  : test status is PASSED (tests/test_address_po.py::test_del_address): 
+WARNING  2025-10-16 13:06:12 [pytest_result_log:128]  : ----------------End: tests/test_address_po.py::test_del_address-----------------
+WARNING  2025-10-16 13:06:12 [pytest_result_log:122]  : --------------Start: tests/test_order_po.py::test_add_cart_and_buy--------------
+INFO     2025-10-16 13:06:44 [pytest_result_log:190]  : test status is PASSED (tests/test_order_po.py::test_add_cart_and_buy): 
+WARNING  2025-10-16 13:06:44 [pytest_result_log:128]  : ---------------End: tests/test_order_po.py::test_add_cart_and_buy---------------
+WARNING  2025-10-16 13:06:44 [pytest_result_log:122]  : ------------------Start: tests/test_users.py::test_upload_img-------------------
+INFO     2025-10-16 13:07:03 [pytest_result_log:190]  : test status is PASSED (tests/test_users.py::test_upload_img): 
+WARNING  2025-10-16 13:07:03 [pytest_result_log:128]  : -------------------End: tests/test_users.py::test_upload_img--------------------

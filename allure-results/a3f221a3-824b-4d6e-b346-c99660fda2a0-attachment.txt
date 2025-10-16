@@ -1,0 +1,1 @@
+文件的绝对路径 C:\Users\tmdic\PycharmProjects\pythonProject_selenium\data\cat.jpg
